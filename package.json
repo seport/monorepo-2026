@@ -15,7 +15,7 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "dev": "concurrently 'npm run -w apps/api dev' 'npm run -w apps/admin dev' 'npm run -w apps/customer dev'"
+    "dev": "concurrently 'npm run -w apps/api dev' 'npm run -w apps/admin dev' 'npm run -w apps/customer dev' 'caddy run'"
   },
   "workspaces": [
     "apps/*",
